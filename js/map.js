@@ -6,7 +6,8 @@
 (function () {
   const width = 960;
   const height = 500;
-  const MARKER_RADIUS = 7;
+  // Units of the 960-wide viewBox: on a phone the map is ~350px wide, so 7 would be under 3px.
+  const MARKER_RADIUS = window.matchMedia("(max-width: 600px)").matches ? 13 : 7;
   const worldUrl = "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json";
 
   const svg = d3.select("#world-map")
@@ -21,6 +22,15 @@
     .translate([width / 2, height / 2]);
 
   const path = d3.geoPath(projection);
+
+  // Same entries as links under the map (shown on small screens, see .conflict-list).
+  d3.select("#conflict-list")
+    .selectAll("li")
+    .data([...CONFLICTS].sort((a, b) => a.title.localeCompare(b.title)))
+    .join("li")
+    .append("a")
+    .attr("href", (d) => d.page)
+    .text((d) => d.title);
 
   d3.json(worldUrl)
     .then((world) => {
