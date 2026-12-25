@@ -9,7 +9,8 @@
 - [x] "Last verified" indicator for every conflict
 - [x] Timeline view per conflict
 - [x] Automatic consistency check between `conflicts.js`, pages and sources (`scripts/check-consistency.mjs` + CI workflow)
-- [x] Content staleness tracking (moved from Ideas): `lastVerified` per conflict, shown on the page and in the map tooltip, flagged "may be out of date" after 90 days (see Decisions, 2026-10-19). Only an automatic report of the oldest pages is still missing (see Ideas)
+- [x] Content staleness tracking (moved from Ideas): `lastVerified` per conflict, shown on the page and in the map tooltip, flagged "may be out of date" after 90 days (see Decisions, 2026-10-19). The report of the oldest pages is `scripts/oldest-pages.mjs` (2026-12-25)
+- [x] Report of the oldest pages (moved from Ideas): `node scripts/oldest-pages.mjs`, ties broken by last content commit, 2026-12-25
 - [x] Timeline / event-log view per conflict (moved from Ideas): automatic extraction in the browser, see Decisions 2026-10-20
 - [x] Validate the three-way content sync (moved from Ideas): `scripts/check-consistency.mjs` plus the CI workflow, 2026-10-18
 - [x] Source registry cross-check (moved from Ideas): a cited domain missing from `data/sources.js` is now an error of the check, 2026-10-19
@@ -34,10 +35,6 @@
 - [ ] Study politics and geopolitics (courses, readings) to support the atlas
 
 ### Ideas not yet built
-
-#### Automatic staleness report
-
-- [ ] Report of the oldest pages. `lastVerified` exists (see Done) but there is still no automatic list of the most overdue pages; either a periodic re-verification pass logged in this file, or a small script/CI summary.
 
 #### Revisiting notes-widget read access
 

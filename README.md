@@ -100,6 +100,10 @@ outlets missing from `data/sources.js` and inline citations missing from
 the page's Sources section (these two are warnings). Exits 1 on errors;
 runs in CI via `.github/workflows/check-consistency.yml`.
 
+`node scripts/oldest-pages.mjs [how-many]` lists the conflict pages from the
+oldest `lastVerified` to the newest (ties: last commit of the content file), to
+pick what to re-verify next. It is a report only and is not run in CI.
+
 ## Previewing locally
 
 The site uses `fetch()` to load markdown content, which most browsers
