@@ -132,6 +132,9 @@ const SOURCES = [
   { id: "ny1-ap", name: "NY1 (Spectrum News)", url: "https://ny1.com", tier: "B", sourceType: "secondary", notes: "Cited here only for republished Associated Press wire copy, attributed inline; judged as AP." },
   { id: "wtop-ap", name: "WTOP News", url: "https://wtop.com", tier: "B", sourceType: "secondary", notes: "Cited here only for republished Associated Press wire copy, attributed inline; judged as AP." },
   { id: "news4jax-ap", name: "News4Jax", url: "https://www.news4jax.com", tier: "B", sourceType: "secondary", notes: "Cited here only for republished Associated Press wire copy, attributed inline; judged as AP." },
+  { id: "haitiantimes", name: "The Haitian Times", url: "https://haitiantimes.com", tier: "C", sourceType: "secondary", notes: "Haitian diaspora newsroom based in the US." },
+  { id: "gleaner-ap", name: "Jamaica Gleaner", url: "https://jamaica-gleaner.com", tier: "B", sourceType: "secondary", notes: "Cited here only for republished Associated Press wire copy, attributed inline." },
+  { id: "care", name: "CARE", url: "https://www.care.org", tier: "C", sourceType: "secondary", notes: "Aid NGO with a humanitarian advocacy role; cited for its summary of IPC findings." },
   { id: "devdiscourse", name: "Devdiscourse", url: "https://www.devdiscourse.com", tier: "B", sourceType: "secondary", notes: "Indian news aggregator; cited here only for republished Reuters wire copy, attributed inline; judged as Reuters." },
   { id: "bostonglobe", name: "The Boston Globe", url: "https://www.bostonglobe.com", tier: "B", sourceType: "secondary", notes: "Cited here for a New York Times report it republished (credited to The New York Times); judged as the NYT." },
   { id: "lanacion", name: "La Nación (English edition)", url: "https://www.lanacion.com.ar/usa/", tier: "B", sourceType: "secondary", notes: "Argentine daily; cited here only for republished wire copy (the agency credit was not visible in the text read), judged as a wire report." },
@@ -140,7 +143,7 @@ const SOURCES = [
   { id: "ewn", name: "Eyewitness News (EWN, South Africa)", url: "https://www.ewn.co.za", tier: "B", sourceType: "secondary", notes: "South African news site; cited here only for republished AFP wire copy, attributed inline." },
 
   // --- Tier C ---
-  { id: "arabnews", name: "Arab News", url: "https://www.arabnews.pk", tier: "C", sourceType: "secondary", notes: "Saudi-owned English-language daily; Saudi Arabia is a diplomatic actor in regional conflicts, so attribute claims and cross-check." },
+  { id: "arabnews", name: "Arab News", url: "https://www.arabnews.pk", domains: ["arabnews.com"], tier: "C", sourceType: "secondary", notes: "Saudi-owned English-language daily; Saudi Arabia is a diplomatic actor in regional conflicts, so attribute claims and cross-check." },
   { id: "fpj", name: "Free Press Journal (India)", url: "https://www.freepressjournal.in", tier: "C", sourceType: "secondary", notes: "Indian daily; India is a party to the Kashmir dispute, so attribute official Indian positions to the government and cross-check." },
   { id: "ocha", name: "UN OCHA / ReliefWeb", url: "https://www.unocha.org", tier: "C", sourceType: "primary" },
   { id: "unhcr", name: "UNHCR", url: "https://www.unhcr.org", tier: "C", sourceType: "primary" },
