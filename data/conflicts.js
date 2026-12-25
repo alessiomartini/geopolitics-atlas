@@ -232,7 +232,7 @@ const CONFLICTS = [
     ],
     page: "conflicts/haiti.html",
     content: "content/haiti.md",
-    lastVerified: "2026-11-07"
+    lastVerified: "2026-12-25"
   },
   {
     id: "taiwan-strait",
