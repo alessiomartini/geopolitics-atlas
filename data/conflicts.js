@@ -125,7 +125,7 @@ const CONFLICTS = [
   {
     id: "yemen",
     title: "Yemen Civil War",
-    summary: "A nine-year war between Yemen's internationally recognized government and the Houthi movement, in a fragile post-2022 truce that came under serious strain in 2026 amid renewed fighting and Houthi attacks on Red Sea shipping.",
+    summary: "A war since 2014 between Yemen's internationally recognized government and the Houthi movement; the post-2022 truce collapsed in 2026 into renewed large-scale fighting, including Houthi attacks on Saudi Arabia.",
     coordinates: [44.5, 15.4],
     zoom: 6,
     places: [

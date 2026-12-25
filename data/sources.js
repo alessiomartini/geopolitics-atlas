@@ -143,7 +143,7 @@ const SOURCES = [
   { id: "ewn", name: "Eyewitness News (EWN, South Africa)", url: "https://www.ewn.co.za", tier: "B", sourceType: "secondary", notes: "South African news site; cited here only for republished AFP wire copy, attributed inline." },
 
   // --- Tier C ---
-  { id: "arabnews", name: "Arab News", url: "https://www.arabnews.pk", tier: "C", sourceType: "secondary", notes: "Saudi-owned English-language daily; Saudi Arabia is a diplomatic actor in regional conflicts, so attribute claims and cross-check." },
+  { id: "arabnews", name: "Arab News", url: "https://www.arabnews.pk", domains: ["arabnews.com"], tier: "C", sourceType: "secondary", notes: "Saudi-owned English-language daily; Saudi Arabia is a diplomatic actor in regional conflicts, so attribute claims and cross-check." },
   { id: "fpj", name: "Free Press Journal (India)", url: "https://www.freepressjournal.in", tier: "C", sourceType: "secondary", notes: "Indian daily; India is a party to the Kashmir dispute, so attribute official Indian positions to the government and cross-check." },
   { id: "ocha", name: "UN OCHA / ReliefWeb", url: "https://www.unocha.org", tier: "C", sourceType: "primary" },
   { id: "unhcr", name: "UNHCR", url: "https://www.unhcr.org", tier: "C", sourceType: "primary" },
