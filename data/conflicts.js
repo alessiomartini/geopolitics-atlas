@@ -104,7 +104,7 @@ const CONFLICTS = [
     ],
     page: "conflicts/myanmar.html",
     content: "content/myanmar.md",
-    lastVerified: "2026-11-07"
+    lastVerified: "2026-12-25"
   },
   {
     id: "drc",
