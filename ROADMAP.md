@@ -36,6 +36,10 @@
 
 ### Ideas not yet built
 
+#### Yemen re-verification
+
+- [ ] Finish re-verifying Yemen (partial on 2026-12-25): the OCHA 22 million / 5.2 million / 29% figures and the BBC and Britannica links.
+
 #### Revisiting notes-widget read access
 
 - [ ] Revisiting notes-widget read access
@@ -43,6 +47,7 @@ If there is ever a reason to browse past notes in-site rather than via Cloudflar
 
 ## Decisions and things tried
 - 2026-11-21 (images, `auto/immagini-conflitti`): images chosen with the Commons API search and verified with imageinfo/extmetadata (author, licence and URL taken from there). Neutral choices (places, landscapes, NASA/ISS photos, humanitarian aid), no photos of violence; GFDL-only licences excluded. The Commons API answers 429 after a few requests: pauses of ~8 s are needed, and the browser can also get 429 on thumbnails. Captions follow the Commons description (some drafts were wrong and were corrected). The consistency check verifies `data/images.js` (id, fields, host, free licence) and the tags in the templates.
+- 2026-12-25 (second pass, same PR): 🤖 DELIBERATE CORRECTIONS: Haiti: Moïse ruled by decree from January 2020 (not 2017); 2025 toll now 8,100+ January-November (UN News) instead of an uncited 5,500; election postponement dated 7/10. The year 2027 for the new election dates is inferred: the AP item does not state it. Myanmar: Suu Kyi is under house arrest since 30/4 (page said imprisoned); turnout 52% in phase one; Crisis Group assessment checked on a repost (progressivevoicemyanmar.org). Yemen: removed the unsourced June pause in Houthi attacks; added both sides' claims on Mokha.
 - 2026-12-25 (partial re-verification, Yemen; `lastVerified` left at 2026-11-07): 🤖 added the western coast offensive and the November withdrawal, Taiz (2-24/12), displacement and ACLED toll; summary updated. DELIBERATE CORRECTIONS: Grundberg's August warning was cited to an Al Jazeera article that does not contain it (now the 11/8 one); 'Saudi- and UAE-backed' Council is now 'Saudi-backed' (UAE left 30/12/2025). Still to verify: the 22 million / 5.2 million / 29% OCHA figures (unocha.org answers 444), the BBC and Britannica links (the fetch tool does not open them), so the casualty paragraph is not re-checked.
 - 2026-12-25 (re-verification, Myanmar): 🤖 added the ICJ genocide judgment of 19/11 (missing until now), the government's and China's objections, late-November air raids, Christmas pause, peace conference 5-9/2/2027; the 28/9 market strike now shows both tolls (33 and ~50). DELIBERATE CORRECTION: the criticism of the election was attributed to a UN special rapporteur, which the cited HRW item does not report; now the UN Secretary-General and HRW. NPR (timeout), Crisis Group (403) and the unocha.org page (444) not openable by the fetch tool; the OCHA figure was checked on the UN Myanmar PDF.
 - 2026-12-25 (re-verification, Haiti): 🤖 added Q3 toll, IPC of 28/10, December contingents, Carrefour offensive (UN: 297 killed 2-10/12), new election dates 18/7 and 4/10/2027 (AP via Jamaica Gleaner, one outlet). DELIBERATE CORRECTIONS: last Kenyan police left 27/4/2026 (not by March); the 1,642 Q1 toll was cited to a UN News item that does not report it, now cited to the right one. New outlets: The Haitian Times, Jamaica Gleaner, CARE. Not checkable: Crisis Group and IPC links answer 403 to the fetch tool; fate of the four Salvadorans missing since 18/10 not established by the sources opened.
@@ -86,6 +91,7 @@ Standing scratchpad for work that spans sessions: what's in progress, known roug
 - Resolved: the `data/sources.js` header comment pointed to a non-existent `SOURCES.md` (fixed 2026-11-21); the three-way sync between `data/conflicts.js`, `conflicts/<id>.html` and `content/<id>.md` is now validated by `scripts/check-consistency.mjs` (2026-10-18).
 
 ## Log
+- 2026-12-25: 🤖 added `scripts/oldest-pages.mjs`; re-verified Haiti and Myanmar (`lastVerified` 2026-12-25) and updated Yemen (partial, date unchanged).
 - 2026-12-24: phones: larger markers, list of the entries under the map, "tap" wording; light/dark button (`theme.js` from site-notes, follows the system at first); note widget 2.1: only the Feedback button stays on the page, the links to the personal site are inside its panel
 - 2026-11-21: 🤖 Docs cleanup: CLAUDE.md shortened (commands, citation rules, noindex kept), ROADMAP translated to English with finished ideas moved to Done, stale "see SOURCES.md" comment in `data/sources.js` now points to `sources.html`.
 - 2026-11-21: 🤖 added 43 free images from Wikimedia Commons (1-2 per conflict, with caption/author/licence/link) to every conflict page (`data/images.js`, `js/conflict-images.js`) and checks in `check-consistency.mjs`; labels of key places on the regional map (`places` in `data/conflicts.js`, `js/region-map.js`, viewport check in `check-consistency.mjs`); 🤖 Hormuz, Qeshm and Essequibo visible on the regional maps of iran-israel and venezuela (`mapCenter`, validated in the check)
